@@ -1,12 +1,12 @@
 {
-  "versionCode": 17,
-  "versionName": "0.8.3",
-  "apk": "https://raw.githubusercontent.com/yyjj2215/pesabell-releases/main/apk/PesaBell-v0.8.3.apk",
-  "sha256": "abccaffdc1d9a1c09a1db995eef3983b125aaef8c8001ec4c53732316e29a6c4",
-  "size": 3625446,
+  "versionCode": 18,
+  "versionName": "0.8.4",
+  "apk": "https://raw.githubusercontent.com/yyjj2215/pesabell-releases/main/apk/PesaBell-v0.8.4.apk",
+  "sha256": "08fa0355d9c9a1c96b070262c2e6da884a907ebae4943addde5038b883c22373",
+  "size": 3779778,
   "notes": {
-    "zh": "交易记录页的搜索框一直显示，不用再找右上角的放大镜。",
-    "en": "The search box is now always shown on the records page: no need to find the magnifier at the top.",
-    "sw": "Kisanduku cha kutafuta sasa kinaonekana kila wakati kwenye ukurasa wa rekodi: hakuna haja ya kutafuta kioo cha kukuza juu."
+    "zh": "收款发不出去时自动改用手机流量重发，网络恢复后马上补发；店里网络或省电设置有问题时首页会提示。可以在「音箱」页上传收款二维码，我们印好贴在音箱上（附 My OneApp 下载步骤）。从交易详情返回时，列表停在原来的位置。",
+    "en": "When a payment cannot get through on the Wi-Fi, PesaBell sends it on mobile data at once, and catches up as soon as the network is back; Home tells you if your network or battery saving is holding it back. Upload your payment QR code in the Speakers tab and we print it on your speaker (with steps for My OneApp). Coming back from a payment, the list stays where you were.",
+    "sw": "Malipo yasipopita kwa Wi-Fi, PesaBell inayatuma kwa data ya simu mara moja, na kufidia mtandao ukirudi; ukurasa wa mwanzo unakuambia kama mtandao au kuokoa betri kunaizuia. Pakia msimbo wako wa QR wa malipo kwenye Spika na tunauchapisha kwenye spika yako (pamoja na hatua za My OneApp). Ukirudi kutoka kwa malipo, orodha inabaki ulipokuwa."
   }
 }
